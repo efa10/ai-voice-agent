@@ -1,0 +1,1 @@
+Hello! This is Shramii, your AI appliance repair assistant. To confirm your scheduled repair visit, press or say 1. To cancel, press or say 2. To reschedule, press or say 3.

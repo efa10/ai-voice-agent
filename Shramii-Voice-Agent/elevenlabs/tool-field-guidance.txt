@@ -1,0 +1,9 @@
+KEEP THE EXISTING process_customer_turn WEBHOOK, AUTHENTICATION AND URL.
+For the recording, set the existing visit_id value to an unused mock booking such as V03.
+The five body parameters are:
+- visit_id: existing fixed mock visit ID. Don't derive it from speech.
+- utterance: LLM prompt, string, required. EXACT latest words spoken by customer. Do not summarize, translate, omit or map to a digit.
+- conversation_id: system dynamic variable system__conversation_id, string, required.
+- language: LLM prompt, string, required. Return en for English or hi for Hindi, based on the user's language preference and substantive sentence. Ignore a stray filler word in a different language.
+- event_type: constant reply, string, required.
+Do not recreate existing credentials, publish any API key, or expose the n8n editor.

@@ -1,0 +1,20 @@
+test_cancel_no_second_promotion (tests.test_policy.PolicyTests.test_cancel_no_second_promotion) ... ok
+test_known_faq (tests.test_policy.PolicyTests.test_known_faq) ... ok
+test_move_and_waitlist (tests.test_policy.PolicyTests.test_move_and_waitlist) ... ok
+test_opt_out_persistent (tests.test_policy.PolicyTests.test_opt_out_persistent) ... ok
+test_partial (tests.test_policy.PolicyTests.test_partial) ... ok
+test_required_cases (tests.test_policy.PolicyTests.test_required_cases) ... ok
+test_success_hindi_and_no_conflict (tests.test_policy.PolicyTests.test_success_hindi_and_no_conflict) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+OK
+1 – Press 7: booked | Invalid key; retain existing booking and reprompt | promoted=[]
+2 – No answer: no_answer | No answer; slot held pending manual confirmation | promoted=[]
+3 – Confirm then not home: cancelled | Customer unavailable or cancelled; released slot offered to next eligible waiting customer | promoted=['P01']
+4 – Vague time: human_review | Customer did not provide a definite supported time slot | promoted=[]
+5 – Full slot: human_review | Requested slot is full; existing slot retained | promoted=[]
+6 – Burning smell: human_review | Potential electrical/fire hazard | promoted=[]
+7 – Unknown repair price: human_review | FAQ has no verified answer | promoted=[]
+8 – Opt out: do_not_call | Opt-out recorded; existing booking held for manual review | promoted=[]

@@ -1,0 +1,10 @@
+{"input": "Fridge is not cooling; near City Hospital; 9 AM", "output": {"appliance_problem": "Fridge is not cooling", "address_landmark": "City Hospital", "preferred_time_slot": "09:00", "unclear": false}}
+{"input": "Washing machine is leaking; near Metro station; 11 AM", "output": {"appliance_problem": "Washing machine is leaking", "address_landmark": "Metro station", "preferred_time_slot": "11:00", "unclear": false}}
+{"input": "AC not cooling; near Central Park; 2 PM", "output": {"appliance_problem": "AC not cooling", "address_landmark": "Central Park", "preferred_time_slot": "14:00", "unclear": false}}
+{"input": "The fridge is noisy; near Lake Road; 4 PM", "output": {"appliance_problem": "The fridge is noisy", "address_landmark": "Lake Road", "preferred_time_slot": "16:00", "unclear": false}}
+{"input": "फ्रिज ठंडा नहीं कर रहा; पास सिटी हॉस्पिटल; सुबह 9", "output": {"appliance_problem": "फ्रिज ठंडा नहीं कर रहा", "address_landmark": "सिटी हॉस्पिटल", "preferred_time_slot": "09:00", "unclear": false}}
+{"input": "वॉशिंग मशीन पानी लीक कर रही है; पास स्कूल; सुबह 11", "output": {"appliance_problem": "वॉशिंग मशीन पानी लीक कर रही है", "address_landmark": "स्कूल", "preferred_time_slot": "11:00", "unclear": false}}
+{"input": "एसी चालू नहीं हो रहा; पास मंदिर; दोपहर 2", "output": {"appliance_problem": "एसी चालू नहीं हो रहा", "address_landmark": "मंदिर", "preferred_time_slot": "14:00", "unclear": false}}
+{"input": "फ्रिज से आवाज आ रही है; पास बाजार; शाम 4", "output": {"appliance_problem": "फ्रिज से आवाज आ रही है", "address_landmark": "बाजार", "preferred_time_slot": "16:00", "unclear": false}}
+{"input": "Come sometime after lunch, maybe", "output": {"appliance_problem": null, "address_landmark": null, "preferred_time_slot": null, "unclear": true}}
+{"input": "फ्रिज खराब है; शायद दोपहर के बाद", "output": {"appliance_problem": "फ्रिज खराब है", "address_landmark": null, "preferred_time_slot": null, "unclear": true}}

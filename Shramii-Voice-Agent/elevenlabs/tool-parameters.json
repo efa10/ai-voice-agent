@@ -1,0 +1,14 @@
+{
+  "name": "process_customer_turn",
+  "description": "Record every customer reply verbatim and obtain the authoritative Shramii scheduling decision and response.",
+  "method": "POST",
+  "url": "https://YOUR-PUBLIC-N8N-HOST/webhook/shramii/turn",
+  "authentication": "Header: X-Shramii-Webhook-Key (configure as a secret in ElevenLabs and n8n)",
+  "body_parameters": [
+    {"name":"visit_id","type":"string","required":true,"value_source":"dynamic variable: visit_id","description":"Fixed mock booking ID, e.g. V01. Never infer from customer speech."},
+    {"name":"utterance","type":"string","required":true,"value_source":"LLM prompt","description":"Customer's exact latest words, including digits, Hindi, questions, cancellation or opt-out. Do not summarize."},
+    {"name":"conversation_id","type":"string","required":true,"value_source":"dynamic variable: system__conversation_id","description":"ElevenLabs system conversation identifier."},
+    {"name":"language","type":"string","required":true,"value_source":"LLM prompt","description":"Return en for English or hi for Hindi only."},
+    {"name":"event_type","type":"string","required":true,"value_source":"constant: reply","description":"Use reply for actual spoken replies. Operator simulation separately supports no_answer."}
+  ]
+}

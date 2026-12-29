@@ -1,0 +1,1 @@
+event_id,timestamp,conversation_id,visit_id,customer_id,customer_name,phone,visit_date,event_type,utterance,intent,language,status,appliance_problem,address_landmark,preferred_time_slot,technician_id,assigned_slot,human_handoff,do_not_call,reason,agent_message,knowledge_source,promoted_visits

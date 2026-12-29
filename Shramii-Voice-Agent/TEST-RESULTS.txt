@@ -1,0 +1,44 @@
+test_arbitrary_time (tests.test_policy.PolicyTests.test_arbitrary_time) ... ok
+test_cancel_no_second_promotion (tests.test_policy.PolicyTests.test_cancel_no_second_promotion) ... ok
+test_date_change_requires_review (tests.test_policy.PolicyTests.test_date_change_requires_review) ... ok
+test_details_before_explicit_choice_do_not_book (tests.test_policy.PolicyTests.test_details_before_explicit_choice_do_not_book) ... ok
+test_faq_interrupts_without_losing_booking_context (tests.test_policy.PolicyTests.test_faq_interrupts_without_losing_booking_context) ... ok
+test_hindi_filler_does_not_change_english (tests.test_policy.PolicyTests.test_hindi_filler_does_not_change_english) ... ok
+test_known_faq (tests.test_policy.PolicyTests.test_known_faq) ... ok
+test_move_and_waitlist (tests.test_policy.PolicyTests.test_move_and_waitlist) ... ok
+test_natural_cancel_and_negation (tests.test_policy.PolicyTests.test_natural_cancel_and_negation) ... ok
+test_natural_confirm_and_out_of_order_details (tests.test_policy.PolicyTests.test_natural_confirm_and_out_of_order_details) ... ok
+test_natural_reschedule_with_time_in_same_reply (tests.test_policy.PolicyTests.test_natural_reschedule_with_time_in_same_reply) ... ok
+test_opt_out_persistent (tests.test_policy.PolicyTests.test_opt_out_persistent) ... ok
+test_overlap (tests.test_policy.PolicyTests.test_overlap) ... ok
+test_partial (tests.test_policy.PolicyTests.test_partial) ... ok
+test_problem_collected_separately (tests.test_policy.PolicyTests.test_problem_collected_separately) ... ok
+test_recording_full_flow (tests.test_policy.PolicyTests.test_recording_full_flow) ... ok
+test_request_human_and_unknown_faq_distinct (tests.test_policy.PolicyTests.test_request_human_and_unknown_faq_distinct) ... ok
+test_required_cases (tests.test_policy.PolicyTests.test_required_cases) ... ok
+test_spoken_time_variants (tests.test_policy.PolicyTests.test_spoken_time_variants) ... ok
+test_success_hindi_and_no_conflict (tests.test_policy.PolicyTests.test_success_hindi_and_no_conflict) ... ok
+test_unqualified_time_does_not_cancel_appointment (tests.test_policy.PolicyTests.test_unqualified_time_does_not_cancel_appointment) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.019s
+
+OK
+
+Isolated recording scenario with fixed demo date (no live records):
+Customer: One.
+Agent: I'll help you confirm your repair visit. What appliance needs repair, and what problem are you experiencing?
+Status: awaiting_details
+
+Customer: My refrigerator is not cooling.
+Agent: I've noted the appliance problem. What is the nearest landmark to your address?
+Status: awaiting_details
+
+Customer: Near City Hospital.
+Agent: I've noted the landmark. What time would work best for you on the scheduled visit date?
+Status: awaiting_details
+
+Customer: I prefer five fifteen PM.
+Agent: Your visit is confirmed for 2026-12-29 at 17:15. Thank you.
+Status: confirmed
+
